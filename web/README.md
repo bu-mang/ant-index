@@ -141,7 +141,7 @@ web/
 
 ## 코드 컨벤션
 
-상세 가이드는 `.claude/agents/frontend.md` 참조. 핵심만:
+상세 가이드는 `../docs/frontend.md` 참조. 핵심만:
 
 - **컬러 시스템** — Tailwind 토큰 사용 (`text-foreground`, `bg-card` 등). **하드코딩된 hex 금지**.
 - **클라이언트 컴포넌트** — TanStack Query 사용 컴포넌트는 `"use client"` 필수 (RSC 안에서 못 씀).
