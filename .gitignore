@@ -7,3 +7,6 @@ __pycache__/
 
 # Camfit CPF 플러그인 산출물 (개인 프로젝트에선 비활성화)
 .cpf/
+
+# macOS
+.DS_Store
